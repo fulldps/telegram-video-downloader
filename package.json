@@ -3,22 +3,27 @@
   "type": "module",
   "version": "1.0.0",
   "description": "",
-  "main": "bot.js",
+  "main": "mtprotoBot.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev": "node --import tsx --watch bot.ts"
+    "dev": "nodemon mtprotoBot.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "types": "./bot.d.ts",
   "dependencies": {
-    "@distube/ytdl-core": "^4.16.12",
+    "@distube/yt-dlp": "^2.0.1",
     "dotenv": "^17.2.3",
     "grammy": "^1.38.3",
-    "muxer": "^1.0.1",
+    "input": "^1.0.1",
     "nodemon": "^3.1.10",
-    "ts-node": "^10.9.2"
+    "progress-estimator": "^0.3.1",
+    "telegram": "^2.26.22",
+    "ts-node": "^10.9.2",
+    "youtube-dl-exec": "^3.0.26",
+    "youtubei.js": "^16.0.1",
+    "yt-dlp-dl": "^1.0.1",
+    "ytdlp-nodejs": "^2.3.5"
   },
   "devDependencies": {
     "@types/node": "^24.7.2",
