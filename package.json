@@ -1,0 +1,34 @@
+{
+  "name": "ts-tg-bot",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "mtprotoBot.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon mtprotoBot.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@distube/yt-dlp": "^2.0.1",
+    "dotenv": "^17.2.4",
+    "grammy": "^1.39.3",
+    "input": "^1.0.1",
+    "nodemon": "^3.1.11",
+    "progress-estimator": "^0.3.1",
+    "telegram": "^2.26.22",
+    "ts-node": "^10.9.2",
+    "youtube-dl-exec": "^3.0.30",
+    "youtubei.js": "^16.0.1",
+    "yt-dlp-dl": "^1.0.1",
+    "ytdlp-nodejs": "^3.4.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.2",
+    "ts-node-dev": "^2.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
